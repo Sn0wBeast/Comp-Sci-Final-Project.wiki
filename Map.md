@@ -1,0 +1,1 @@
+The map of the game Conqueror! contains 9 kingdoms
