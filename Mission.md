@@ -1,0 +1,1 @@
+Your mission is to depose the kings of the other 8  kingdoms and become the emperor of the land. You must face many monsters and defeat many foes to complete this task.
